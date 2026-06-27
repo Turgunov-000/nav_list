@@ -1,0 +1,26 @@
+ p {
+    color:black;
+    padding-left:40px;
+ }
+
+
+a {
+    width: 100px;
+    background-color: brown;
+    text-decoration: none;
+    color:aliceblue;
+    padding: 5px 5px;
+    border-radius: 50px;
+    text-align: center;
+    margin-top: 10px;
+}
+a::after {
+    content: "🚶🏻‍➡️";
+}
+.list-item::first-letter {
+    color:blue;
+    font-size: 50px;
+}
+.list-box::first-line {
+    color:brown;
+}
